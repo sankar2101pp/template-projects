@@ -1,0 +1,171 @@
+*
+{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+
+}
+.first-page
+{
+  width:90%;
+}
+
+.first-page .navbar
+{
+  padding: 5px;
+  display: flex;
+  justify-content: space-around;
+  
+  position: fixed;
+ 
+}
+.first-page .navbar .logo
+{
+	font-size: 15px;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+.first-page .navbar .menu
+ {
+  width: 100%;
+  margin-right: 10%;
+  list-style-type: none;
+  font-size: 20px;
+  width: 40%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  position: sticky;
+  top: 0;
+
+
+}
+.first-page .navbar .menu li 
+{
+  display: flex;
+  padding: 0px 30px;
+}
+
+.first-page .navbar .menu li a 
+{
+  text-decoration: none;
+  display: flex;
+  color: black;
+}
+
+.first-page .navbar .menu  .button1
+{
+
+  height: 45px;
+  width: 80px;
+  margin-left: -15%;
+  border-radius: 10px;
+  border: none;
+  background-color: whitesmoke;
+}
+
+.first-page .navbar .menu  .button2
+{
+
+  height: 40px;
+  width: 100px;
+  margin-left: -25%;
+  border-radius: 10px;
+  border: none;
+  background-color: orange;
+}
+
+
+.first-page .navbar .menu li :hover  
+{
+	color: blue;
+	transition: 1s;
+	transform: scale(1.1);
+}
+
+
+.first-page .para1
+{
+  padding: 50px;
+  padding-top: 8%;
+  padding-left: 35%;
+  font-size: 50px;
+
+}
+
+
+.first-page .para2
+{
+  padding: 30px;
+  padding-left: -50%;
+  font-size: 20px;
+
+}
+
+.first-page .button3
+{ 
+  height: 50px;
+  width: 100px;
+  margin-left: 45%;
+  border-radius: 10px;
+  border: none;
+  background-color: orange;
+  color: white;
+}
+
+.first-page .image
+{
+  display: flex;
+  position: relativee;
+}
+.first-page .image .image1
+{
+  height: 400px;
+  width: 500px;
+  margin-top: 8%;
+  margin-left: 10%;
+  border-radius: 10px;
+  border: none;
+  position: absolute;
+}
+
+.first-page .image .image2
+{
+  height: 400px;
+  width: 500px;
+  margin-top: 2%;
+  margin-left: 40%;
+  border-radius: 10px;
+  border: none;
+  position: absolute;
+}
+
+.second-page
+{
+  width: 90%;
+}
+
+.second-page .para .para1
+{
+  padding: 80px;
+  padding-top: 50%;
+  padding-left: 35%;
+  font-size: 50px;
+}
+
+.second-page .para .para2
+{
+  padding: 80px;
+  padding-top: 3px;
+  padding-left: 25%;
+  font-size: 30px;
+}
+
+
+
+
+
+
+
+
